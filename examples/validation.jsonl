@@ -1,0 +1,8 @@
+{"source":"早晨想喝咖啡","target":"🌅☕","type":"forward"}
+{"source":"🌅☕","target":"早晨想喝咖啡","type":"reverse"}
+{"source":"我不想喝咖啡","target":"🚫☕","type":"forward"}
+{"source":"🚫☕","target":"我不想喝咖啡","type":"reverse"}
+{"source":"雨停了，终于可以去骑车","target":"🌧️🔚🚲😌","type":"forward"}
+{"source":"🌧️🔚🚲😌","target":"雨停了，终于可以去骑车","type":"reverse"}
+{"source":"放下手机，准备睡觉","target":"📱⬇️😴","type":"forward"}
+{"source":"📱⬇️😴","target":"放下手机，准备睡觉","type":"reverse"}
